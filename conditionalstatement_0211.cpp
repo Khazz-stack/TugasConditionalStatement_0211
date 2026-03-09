@@ -25,4 +25,7 @@ string statusBMI(float bmi) {
     else if (bmi < 30) {
         return "Berat Badan Kelebihan";
     } 
+     else {
+        return "Obesitas";
+    }
 }
